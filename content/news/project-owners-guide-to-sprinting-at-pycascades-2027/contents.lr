@@ -1,0 +1,47 @@
+title: Project Owner’s Guide to Sprinting at PyCascades 2027
+---
+author: Ben C
+---
+body:
+
+Sprints are a fun way to apply some cool things you may have learned at the convention to real-life projects. As a project owner, you get the opportunity to talk to contributors who may become core to your project's success. As a contributor, you get to help out your favorite projects, meet the maintainers, and share skills with other contributors. If you would like to run a Sprint at PyCascades 2027, in-person or remotely, please sign up [here](https://forms.gle/UkNU92yaKVf7T5yi6)!
+
+The sprint date is Monday March 22, 2027 at Alder Hall on the University of Washington campus in Seattle, or remotely (remote sprint owners will receive comms information before the event). For new sprint leaders and old, we have a few basic tips that should make your sprint a success.
+
+Get your repo in shape:
+
+- Make sure your README files and other documentation pieces are legible and instruct devs on how they can get started coding right away
+- Ensure there are no obvious stumbling blocks to new contributors
+
+Set out the house rules:
+
+- Have a contributor’s guide (this may involve thinking about the best way for contributors to create Pull Requests etc.)
+- Let people know about anything unusual that needs to be taken into account when working on your project
+
+Spruce up the backlog:
+
+- Wherever you’re tracking work, make sure some items are clearly marked as good first issues
+- Conversely, if there are things you don’t want people to sprint on, make sure those are marked too
+
+Have an elevator pitch:
+
+- At the indicated time on Sunday’s schedule, you’ll have a brief period of time to talk about your project to prospective sprinters. Make sure you’re ready!
+
+Run the sprint!
+
+- Be ready to talk to people as they visit your sprint table / comms channel
+- Meet sprinters at their level without assuming their capabilities
+- Help less experienced coders / contributors get connected with more experienced folks, if available
+- Know your own limits and practice self-care and stress management
+
+We look forward to seeing you there! Please don’t hesitate to email [sprints@pycascades.com](mailto:sprints@pycascades.com) if you have any questions.
+
+---
+intro: Interested in running a Sprint at PyCascades 2027? Worried about how it's done? We're here to help, with these tips to set you up for success!
+---
+pub_date: 2026-12-03
+---
+tags:
+
+2027
+sprints
